@@ -1,0 +1,158 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "pricing": "Pricing", 
+    "safety": "Safety",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "title": "Albania's Premier Go-Kart Racing Experience",
+    "subtitle": "Professional 550m outdoor track with 12 high-performance SODI RT8 karts. Experience the thrill of real racing in Tirana's most trusted karting facility.",
+    "bookNow": "Book Your Race Now",
+    "viewPricing": "View Track & Pricing"
+  },
+  "about": {
+    "title": "Why Choose Kartodrom Tirana?",
+    "subtitle": "Since 2011, we've been Albania's premier go-karting destination, combining professional-grade equipment with unmatched safety standards and genuine passion for motorsport.",
+    "experience": {
+      "title": "Albania's Most Trusted Racing Experience",
+      "description": "Established in 2011, Kartodrom Tirana has been the cornerstone of motorsport entertainment in Albania. What started as a vision to bring professional-grade go-karting to Tirana has evolved into the country's most respected racing facility."
+    }
+  },
+  "features": {
+    "safety": {
+      "title": "Safety First", 
+      "description": "Professional safety equipment and trained staff ensure your security on track"
+    },
+    "performance": {
+      "title": "Professional Equipment",
+      "description": "State-of-the-art SODI RT8 karts with GX 270cc engines, maintained to the highest standards"
+    },
+    "track": {
+      "title": "550m Professional Circuit",
+      "description": "Challenging track design combining technical sections with high-speed straights"
+    }
+  },
+  "telemetry": {
+    "title": "Live Telemetry",
+    "speed": "Speed",
+    "lapTime": "Lap Time",
+    "position": "Position",
+    "bestLap": "Best Lap",
+    "totalLaps": "Total Laps"
+  },
+  "instagram": {
+    "title": "Follow Our Adventures",
+    "subtitle": "See the latest action from our track"
+  },
+  "pricing": {
+    "title": "Racing Packages",
+    "subtitle": "Choose the perfect racing experience for your needs. All packages include professional equipment, safety briefing, and our commitment to an unforgettable experience.",
+    "individual": {
+      "name": "Individual Racing",
+      "duration": "10 minutes",
+      "price": "1,500 ALL",
+      "description": "Perfect for first-time racers or quick adrenaline rush"
+    },
+    "extended": {
+      "name": "Extended Session", 
+      "duration": "20 minutes",
+      "price": "2,500 ALL",
+      "description": "Extended racing time for serious fun",
+      "popular": true
+    },
+    "group": {
+      "name": "Group Package",
+      "duration": "15 min each", 
+      "price": "1,200 ALL per person",
+      "description": "Ideal for groups, parties, and corporate events",
+      "minPeople": "min. 5 people"
+    }
+  },
+  "safety": {
+    "title": "Safety First",
+    "subtitle": "With over 13 years of operation and a perfect safety record, we maintain the highest safety standards in the industry. Your well-being is our top priority, always.",
+    "record": "13 Years Perfect Safety Record",
+    "protocols": {
+      "briefing": "Comprehensive safety orientation covering track rules, kart operation, and emergency procedures",
+      "equipment": "Professional fitting of safety gear including helmet, racing suit, and protective equipment",
+      "practice": "Guided practice lap to familiarize drivers with the track layout and safety features",
+      "monitoring": "Real-time monitoring by trained marshals throughout the entire racing session"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Ready to experience the thrill? Contact us to book your racing session or learn more about our packages. We're here to help make your visit unforgettable.",
+    "phone": "+355 69 211 4137",
+    "email": "kartodrom.al@hotmail.com",
+    "address": "Rruga Prushit, Vaqarr, 1km nga Kombinati, Tiranë 1041, Albania",
+    "hours": {
+      "weekdays": "Monday - Friday: 10:00 AM - 10:00 PM",
+      "weekends": "Saturday - Sunday: 10:00 AM - 11:00 PM",
+      "holidays": "Holidays: 10:00 AM - 11:00 PM"
+    }
+  },
+  "booking": {
+    "title": "Book Your Racing Experience",
+    "selectPackage": "Select Package",
+    "selectDate": "Select Date", 
+    "selectTime": "Select Time",
+    "personalInfo": "Personal Information",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "confirmBooking": "Confirm Booking",
+    "totalPrice": "Total Price"
+  },
+  "footer": {
+    "description": "Since 2011, Albania's premier go-karting destination. Professional 550m track with LED lighting, 12 SODI RT8 karts, and unmatched safety standards.",
+    "quickLinks": "Quick Links",
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Enter your email"
+    },
+    "contact": {
+      "title": "Contact Info"
+    },
+    "hours": {
+      "title": "Operating Hours"
+    },
+    "bookAdvance": {
+      "title": "Book in Advance!",
+      "description": "Reserve your slot to guarantee your racing experience"
+    },
+    "copyright": "All rights reserved.",
+    "since": "Racing Since",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "hero": {
+    "title": "Albania's Premier Go-Kart Racing Experience",
+    "subtitle": "Professional 550m outdoor track with LED lighting and 12 high-performance SODI RT8 karts. Experience the thrill of real racing at Tirana's most trusted karting facility since 2011.",
+    "bookNow": "Book Your Race",
+    "watchVideo": "Watch Video",
+    "pauseVideo": "Pause Video",
+    "scrollDown": "Scroll Down"
+  },
+  "stats": {
+    "yearsExperience": "Years Experience",
+    "customers": "Happy Customers",
+    "speed": "Max Speed",
+    "trackLength": "Track Length"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "next": "Next",
+    "previous": "Previous",
+    "home": "Home"
+  }
+}
