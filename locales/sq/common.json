@@ -1,0 +1,195 @@
+{
+  "navigation": {
+    "home": "Ballina",
+    "pricing": "Çmimet",
+    "gallery": "Galeria",
+    "about": "Rreth Nesh",
+    "contact": "Kontakti",
+    "book": "Rezervo Tani"
+  },
+  "hero": {
+    "title": "Përjeto Emocionin në Kartodrom Shqipëria",
+    "subtitle": "Përvojë profesionale go-kart në zemër të Tiranës",
+    "bookNow": "Rezervo Garën Tënde",
+    "watchVideo": "Shiko Videon"
+  },
+  "features": {
+    "safety": {
+      "title": "Siguria në Vend të Parë",
+      "description": "Pajisje profesionale sigurie dhe staf i trajnuar sigurojnë sigurinë tuaj në pistë"
+    },
+    "performance": {
+      "title": "Performance i Lartë",
+      "description": "12 SODI RT8 karts me motorrë GX 270cc për përvojë profesionale gare"
+    },
+    "track": {
+      "title": "Pistë Profesionale",
+      "description": "Qark sfidues 550m i projektuar për si fillestarët ashtu edhe shoferët me përvojë"
+    }
+  },
+  "telemetry": {
+    "title": "Telemetri Live",
+    "speed": "Shpejtësia",
+    "lapTime": "Koha e Xhiros",
+    "position": "Pozita",
+    "bestLap": "Xhiroja më e Mirë",
+    "totalLaps": "Xhiro Totale"
+  },
+  "instagram": {
+    "title": "Ndiq Aventurat Tona",
+    "subtitle": "Shiko aksionin më të fundit nga pista jonë"
+  },
+  "booking": {
+    "title": "Rezervo Përvojën Tënde të Garës",
+    "selectPackage": "Zgjidh Paketën",
+    "selectDate": "Zgjidh Datën",
+    "selectTime": "Zgjidh Orën",
+    "personalInfo": "Informacione Personale",
+    "name": "Emri i Plotë",
+    "email": "Adresa Email",
+    "phone": "Numri i Telefonit",
+    "confirmBooking": "Konfirmo Rezervimin",
+    "totalPrice": "Çmimi Total"
+  },
+  "footer": {
+    "description": "Që nga 2011, destinacioni kryesor i go-kart në Shqipëri. Pistë profesionale 550m me ndriçim LED, 12 karta SODI RT8, dhe standarde sigurie të pashikueshme.",
+    "quickLinks": "Lidhje të Shpejta",
+    "newsletter": {
+      "title": "Qëndro i Informuar",
+      "placeholder": "Shkruaj email-in tënd"
+    },
+    "contact": {
+      "title": "Informacione Kontakti"
+    },
+    "hours": {
+      "title": "Oraret e Punës"
+    },
+    "bookAdvance": {
+      "title": "Rezervo Paraprakisht!",
+      "description": "Rezervo vendin tënd për të garantuar përvojën tënde të garës"
+    },
+    "copyright": "Të gjitha të drejtat të rezervuara.",
+    "since": "Duke Garuar Që nga",
+    "privacy": "Politika e Privatësisë",
+    "terms": "Kushtet e Shërbimit"
+  },
+  "hero": {
+    "title": "Përjeto Emocionin në Kartodrom Shqipëria",
+    "subtitle": "Pistë profesionale 550m në natyrë me ndriçim LED dhe 12 karta SODI RT8 me performancë të lartë. Përjeto emocionin e garës së vërtetë në qendrën më të besueshme të kart-ing në Tiranë që nga 2011.",
+    "bookNow": "Rezervo Garën Tënde",
+    "watchVideo": "Shiko Videon",
+    "pauseVideo": "Ndalo Videon",
+    "scrollDown": "Zbrit Poshtë"
+  },
+  "stats": {
+    "yearsExperience": "Vite Përvojë",
+    "customers": "Klientë të Kënaqur",
+    "speed": "Shpejtësia Maksimale",
+    "trackLength": "Gjatësia e Pistës"
+  },
+  "pricing": {
+    "title": "Paketa Garash",
+    "subtitle": "Zgjidh përvojën perfekte të garës për nevojat e tua. Të gjitha paketat përfshijnë pajisje profesionale, udhëzime sigurie, dhe angazhimin tonë për një përvojë të paharrueshme.",
+    "individual": {
+      "name": "Gara Individuale",
+      "duration": "10 minuta",
+      "price": "1,500 ALL",
+      "description": "Perfekte për garuesit e parë herë ose për adrenalinë të shpejtë"
+    },
+    "extended": {
+      "name": "Seancë e Zgjeruar",
+      "duration": "20 minuta", 
+      "price": "2,500 ALL",
+      "description": "Kohë gare e zgjeruar për argëtim serioz",
+      "popular": true
+    },
+    "group": {
+      "name": "Paketë Grupi",
+      "duration": "15 min secili",
+      "price": "1,200 ALL për person",
+      "description": "Ideale për grupe, festa dhe evente korporative",
+      "minPeople": "min. 8 persona"
+    }
+  },
+  "contact": {
+    "title": "Na Kontaktoni",
+    "subtitle": "Gati të përjetoni emocionin? Na kontaktoni për të rezervuar sesionin tuaj të garës ose për të mësuar më shumë rreth paketave tona. Jemi këtu për t'ju ndihmuar ta bëjmë vizitën tuaj të paharrueshme.",
+    "phone": "+355 69 211 4137",
+    "email": "kartodrom.al@hotmail.com",
+    "address": "Rruga Prushit, Vaqarr, 1km nga Kombinati, Tiranë 1041, Shqipëri",
+    "hours": {
+      "weekdays": "E Hënë - E Premte: 10:00 - 22:00",
+      "weekends": "E Shtunë - E Diel: 10:00 - 23:00",
+      "holidays": "Festa: 10:00 - 23:00"
+    }
+  },
+  "about": {
+    "title": "Pse të Zgjedhësh Kartodrom Tiranë?",
+    "subtitle": "Që nga 2011, kemi qenë destinacioni kryesor i go-kart në Shqipëri, duke kombinuar pajisje të klasit profesional me standarde sigurie të pashikueshme dhe pasion të vërtetë për motorsportin.",
+    "experience": {
+      "title": "Përjoja Më e Besueshme e Garës në Shqipëri",
+      "description": "I themeluar në 2011, Kartodrom Tirana ka qenë gurthemeli i argëtimit motorsportiv në Shqipëri. Ajo që filloi si një vizion për të sjellë go-kart të klasit profesional në Tiranë ka evoluar në qendrën më të respektuar të garës në vend."
+    }
+  },
+  "features": {
+    "safety": {
+      "title": "Siguria në Vend të Parë",
+      "description": "Pajisje profesionale sigurie dhe staf i trajnuar sigurojnë sigurinë tuaj në pistë"
+    },
+    "performance": {
+      "title": "Pajisje Profesionale",
+      "description": "Karta SODI RT8 me teknologji të avancuar, të mirëmbajtura në standardet më të larta"
+    },
+    "track": {
+      "title": "Qark Profesional 550m",
+      "description": "Dizajn sfidues piste që kombinon seksione teknike me drejtëza me shpejtësi të lartë"
+    }
+  },
+  "safety": {
+    "title": "Siguria Përpara",
+    "subtitle": "Me mbi 13 vjet operim dhe një rekord të përkryer sigurie, ne mbajmë standardet më të larta të sigurisë në industri. Mirëqenia juaj është prioriteti ynë kryesor, gjithmonë.",
+    "record": "13 Vjet Rekord i Përkryer Sigurie",
+    "protocols": {
+      "briefing": "Orientim i plotë sigurie që mbulon rregullat e pistës, operimin e kartit dhe procedurat e emergjencës",
+      "equipment": "Pajisje profesionale sigurie duke përfshirë helmetë, kostume gare dhe pajisje mbrojtëse",
+      "practice": "Xhiro udhëzimi për t'u njohur me pistën dhe karakteristikat e sigurisë",
+      "monitoring": "Monitorim në kohë reale nga marshallë të trajnuar gjatë gjithë sesionit të garës"
+    }
+  },
+  "telemetry": {
+    "title": "Telemetri Live",
+    "speed": "Shpejtësia",
+    "lapTime": "Koha e Xhiros",
+    "position": "Pozita",
+    "bestLap": "Xhiroja më e Mirë",
+    "totalLaps": "Xhiro Totale"
+  },
+  "instagram": {
+    "title": "Ndiq Aventurat Tona",
+    "subtitle": "Shiko aksionin më të fundit nga pista jonë"
+  },
+  "booking": {
+    "title": "Rezervo Përvojën Tënde të Garës",
+    "selectPackage": "Zgjidh Paketën",
+    "selectDate": "Zgjidh Datën",
+    "selectTime": "Zgjidh Orën",
+    "personalInfo": "Informacione Personale",
+    "name": "Emri i Plotë",
+    "email": "Adresa Email",
+    "phone": "Numri i Telefonit",
+    "confirmBooking": "Konfirmo Rezervimin",
+    "totalPrice": "Çmimi Total"
+  },
+  "common": {
+    "loading": "Duke u ngarkuar...",
+    "error": "Diçka shkoi keq",
+    "retry": "Provo Përsëri",
+    "close": "Mbyll",
+    "save": "Ruaj",
+    "cancel": "Anulo",
+    "submit": "Dërgo",
+    "next": "Tjetër",
+    "previous": "Mëparshëm",
+    "home": "Ballina"
+  }
+}

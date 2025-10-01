@@ -1,51 +1,23 @@
-import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import './globals.css';
-import { Sidebar } from '@/components/layout/sidebar';
-import { Header } from '@/components/layout/header';
-import { Toaster } from 'react-hot-toast';
+import type { Metadata } from 'next'
+import { Orbitron } from 'next/font/google'
+import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] });
+const orbitron = Orbitron({ 
+  subsets: ['latin'],
+  variable: '--font-orbitron',
+  display: 'swap',
+})
 
 export const metadata: Metadata = {
-  title: 'Kartodrom Admin - Race Control System',
-  description: 'Professional karting facility management',
-};
+  title: 'Kartodrom Albania - Premier Go-Karting Experience',
+  description: 'Experience the thrill of racing at Albania\'s premier go-karting facility in Tirana',
+  keywords: 'karting, go-kart, racing, tirana, albania, kartodrom',
+}
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode;
+  children: React.ReactNode
 }) {
-  return (
-    <html lang="en">
-      <body className={`${inter.className} bg-gray-950 text-white`}>
-        <div className="flex h-screen">
-          {/* Sidebar */}
-          <Sidebar />
-          
-          {/* Main Content */}
-          <div className="flex-1 flex flex-col">
-            {/* Header */}
-            <Header />
-            
-            {/* Page Content */}
-            <main className="flex-1 overflow-auto bg-gray-900">
-              {children}
-            </main>
-          </div>
-        </div>
-        
-        <Toaster 
-          position="bottom-right"
-          toastOptions={{
-            style: {
-              background: '#1f2937',
-              color: '#fff',
-            },
-          }}
-        />
-      </body>
-    </html>
-  );
+  return children
 }

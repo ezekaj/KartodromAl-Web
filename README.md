@@ -1,285 +1,244 @@
-# 🏁 Kartodrom Albania - Admin Dashboard
+# 🏎️ Kartodrom Albania Website
 
-Professional race control and business management system for Kartodrom Albania.
+A high-performance, multilingual website for Kartodrom Albania built with Next.js 14, TypeScript, and TailwindCSS. Features a racing-themed neon design, PWA capabilities, and social media integrations.
 
-## 🚀 Features
+## ✨ Features
 
-### Race Control
-- **Live Session Management**: Start, monitor, and control practice/qualifying/race sessions
-- **Transponder Management**: Visual grid for managing 30 transponders with battery status
-- **Live Timing**: Real-time lap times, positions, and gaps with 100ms updates
-- **Emergency Stop**: Immediate session halt capability for safety
+- **🌍 Multilingual**: Albanian (sq) and English (en) support
+- **🎨 Racing Theme**: Neon lime/cyan colors with Orbitron font
+- **📱 PWA Ready**: Installable with offline support
+- **🚀 Performance**: Lighthouse score ≥95 on mobile
+- **📸 Social Integration**: Instagram feed & Facebook events
+- **📊 Live Telemetry**: Real-time racing data dashboard
+- **🌙 Dark/Light Mode**: Theme toggle support
+- **📱 Responsive**: Mobile-first design
 
-### Business Analytics
-- **Revenue Dashboard**: Real-time revenue tracking and analytics
-- **Customer Management**: Track bookings, customers, and session history
-- **Leaderboards**: Daily, weekly, monthly, and all-time records
-- **Reporting**: Comprehensive business reports and data export
+## 🚀 Quick Start
 
-### System Integration
-- **LapSnapper v5.20**: Full integration with professional timing system
-- **Auto-Discovery**: Automatic detection when IP changes (scans 192.168.1.100-110)
-- **TV Display**: Live timing feed for customer viewing
-- **Database**: Cloud-based data persistence with Supabase
+### Prerequisites
 
-## 📋 System Requirements
+- Node.js 18+ 
+- npm or yarn
+- Git
 
-- **Transponders**: 30 units configured
-- **LapSnapper**: v5.20 with PIN 1234
-- **Network**: Local network access (192.168.1.x)
-- **Display**: TV screens for live timing display
-- **Node.js**: v18+ 
-- **Browser**: Chrome/Edge/Firefox (latest)
+### Installation
 
-## 🛠️ Installation
+1. Clone the repository:
+```bash
+git clone https://github.com/ezekaj/KartodromAl-Web.git
+cd KartodromAl-Web
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Copy environment variables:
+```bash
+cp .env.example .env.local
+```
+
+4. Configure environment variables (see below)
+
+5. Run development server:
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the website.
+
+## 🔑 Environment Variables
+
+Create a `.env.local` file with the following variables:
+
+### Required Variables
+
+```env
+# Instagram Basic Display API
+IG_TOKEN=your_instagram_access_token
+IG_USER_ID=your_instagram_user_id
+
+# Facebook Graph API  
+FB_TOKEN=your_facebook_access_token
+FB_PAGE_ID=your_facebook_page_id
+
+# Google Sheets API
+GOOGLE_SHEET_ID=your_google_sheet_id
+GOOGLE_API_KEY=your_google_api_key
+```
+
+### Optional Variables
+
+```env
+# Contact Form Email
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASS=your_app_password
+
+# Google Analytics
+NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX
+```
+
+## 📂 Project Structure
+
+```
+kartodrom-albania/
+├── app/
+│   ├── [lang]/          # Internationalized routes
+│   │   ├── page.tsx      # Homepage
+│   │   ├── rezervo/      # Booking page
+│   │   ├── cmimet/       # Pricing page
+│   │   ├── galeria/      # Gallery page
+│   │   ├── rreth-nesh/   # About page
+│   │   └── kontakt/      # Contact page
+│   ├── api/              # API routes
+│   │   ├── prices/       # Pricing from Google Sheets
+│   │   ├── instagram/    # Instagram feed
+│   │   ├── laps/         # Telemetry data
+│   │   └── manifest/     # Dynamic PWA manifest
+│   └── globals.css       # Global styles
+├── components/
+│   ├── ui/               # UI components
+│   ├── layout/           # Layout components
+│   └── sections/         # Page sections
+├── public/
+│   ├── docs/             # PDF documents
+│   ├── videos/           # Video assets
+│   └── manifest.json     # PWA manifest
+└── locales/              # Translation files
+    ├── sq/               # Albanian
+    └── en/               # English
+```
+
+## 🛠️ Available Scripts
 
 ```bash
-# Clone repository
-git clone [repository-url]
-cd kartodrom-admin
+# Development
+npm run dev          # Start development server
+npm run build        # Build for production
+npm run start        # Start production server
 
-# Install dependencies
-npm install
+# Code Quality
+npm run lint         # Run ESLint
+npm run type-check   # TypeScript checking
+npm run format       # Format with Prettier
 
-# Configure environment
-cp .env.example .env.local
+# Analysis
+npm run analyze      # Bundle size analysis
+npm run lighthouse   # Performance audit
+```
 
-# Start development server (port 3001)
-npm run dev
+## 📱 PWA Features
 
-# Build for production
+The website is a Progressive Web App with:
+
+- **Installable**: Add to home screen on mobile/desktop
+- **Offline Support**: Service worker caching
+- **App Shortcuts**: Quick access to booking & pricing
+- **Push Notifications**: (optional) Event reminders
+- **Background Sync**: Form submissions when offline
+
+## 🎨 Design System
+
+### Colors
+- **Background**: `#0A0A0A` (day) / `#000000` (night)
+- **Primary**: Neon Lime `#39FF14`
+- **Secondary**: Neon Cyan `#00E5FF`
+- **Text**: White/Gray scale
+
+### Typography
+- **Font**: Orbitron (Google Fonts)
+- **Sizes**: 8pt grid system
+- **Weights**: 400, 600, 700, 900
+
+### Components
+- **NeonButton**: Glowing button with hover effects
+- **LangToggle**: Language switcher
+- **InstagramFeed**: Social media gallery
+- **LiveTelemetry**: Racing dashboard
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+
+1. Push to GitHub
+2. Import to Vercel
+3. Add environment variables
+4. Deploy
+
+```bash
+vercel --prod
+```
+
+### Docker
+
+```bash
+docker build -t kartodrom-albania .
+docker run -p 3000:3000 kartodrom-albania
+```
+
+### Traditional Hosting
+
+```bash
 npm run build
-
-# Start production server
 npm run start
 ```
 
-## 🔧 Configuration
+## 📊 Performance
 
-### Environment Variables
-Create a `.env.local` file:
+Target metrics (Lighthouse):
+- **Performance**: ≥95
+- **Accessibility**: ≥95
+- **Best Practices**: ≥95
+- **SEO**: ≥95
+- **PWA**: 100
 
-```env
-# Database
-DATABASE_URL=your_supabase_url
-DATABASE_KEY=your_supabase_anon_key
+## 🔧 API Integrations
 
-# LapSnapper
-LAPSNAPPER_PIN=1234
-LAPSNAPPER_IP_RANGE=192.168.1.100-110
-LAPSNAPPER_PORT=9001
+### Instagram Basic Display API
+1. Create Facebook App
+2. Add Instagram Basic Display product
+3. Generate long-lived access token
+4. Add token to `.env.local`
 
-# Session Defaults
-DEFAULT_SESSION_DURATION=10
-MAX_SESSION_DURATION=30
+### Facebook Graph API
+1. Create Facebook App
+2. Get Page Access Token
+3. Add permissions for Events API
+4. Add token to `.env.local`
 
-# Admin Auth
-ADMIN_USERNAME=admin
-ADMIN_PASSWORD=your_secure_password
-```
+### Google Sheets API
+1. Create Google Cloud project
+2. Enable Sheets API
+3. Create API key
+4. Share sheet with service account
+5. Add credentials to `.env.local`
 
-### LapSnapper Connection
-The system auto-discovers LapSnapper on the network:
-- Scans IP range: 192.168.1.100-110
-- WebSocket port: 9001
-- Default PIN: 1234
-- Wire format: Little-endian 2-byte messageID + 4-byte length + JSON
+## 🤝 Contributing
 
-## 🎮 Usage Guide
+1. Fork the repository
+2. Create feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add AmazingFeature'`)
+4. Push to branch (`git push origin feature/AmazingFeature`)
+5. Open Pull Request
 
-### Starting a Race Session
+## 📄 License
 
-1. **Navigate to Race Control**
-   - Click "Race Control" in sidebar or use dashboard quick action
-
-2. **Select Transponders**
-   - Click on available transponders in the visual grid
-   - Green = Good battery (>70%)
-   - Yellow = Low battery (30-70%)
-   - Red = Critical battery (<30%)
-   - Orange pulse = Currently in use
-
-3. **Configure Session**
-   - **Practice**: Free driving session for warm-up
-   - **Qualifying**: Time trial for best lap times
-   - **Race**: Competitive racing with positions
-   - Set duration: 5, 10, 15, 20, 25, or 30 minutes
-   - Optional lap limit (0 = unlimited)
-   - Enable/disable yellow flags
-   - Auto-finish on time option
-
-4. **Monitor Session**
-   - Live timing updates every 100ms
-   - Position changes with visual indicators
-   - Gap to leader and intervals
-   - Best lap highlighting (purple)
-   - Personal best highlighting (green)
-
-5. **Emergency Procedures**
-   - **EMERGENCY STOP**: Red button stops all karts immediately
-   - **Session Stop**: Orange button for normal session end
-   - **Yellow Flag**: Slow down signal to all drivers
-
-### Dashboard Overview
-
-- **Today's Revenue**: Real-time income tracking
-- **Active Customers**: Current and total for the day
-- **Best Lap**: Track record monitoring
-- **Transponder Status**: Available/in-use count
-- **Live Session Card**: Quick view of current race
-- **Quick Actions**: One-click common tasks
-
-### Analytics & Reports
-
-1. **Revenue Analytics**
-   - Hourly, daily, weekly, monthly views
-   - Peak hours identification
-   - Average transaction values
-   - Growth trends
-
-2. **Customer Analytics**
-   - New vs returning customers
-   - Session frequency
-   - Average lap times
-   - Improvement tracking
-
-3. **Leaderboards**
-   - Daily champions
-   - Weekly rankings
-   - Monthly competitions
-   - All-time records
-   - Filter by age groups
-
-## 🏗️ Architecture
-
-```
-kartodrom-admin/
-├── app/                    # Next.js app directory
-│   ├── page.tsx           # Dashboard
-│   ├── race-control/      # Race management
-│   ├── timing/            # Live timing display
-│   ├── customers/         # Customer management
-│   ├── bookings/          # Booking system
-│   ├── analytics/         # Business analytics
-│   └── settings/          # System configuration
-├── components/
-│   ├── ui/                # Reusable UI components
-│   ├── race/              # Race-specific components
-│   ├── charts/            # Data visualization
-│   ├── cards/             # Dashboard cards
-│   └── layout/            # Layout components
-├── lib/
-│   ├── lapsnapper/        # LapSnapper integration
-│   │   ├── client.ts      # WebSocket client
-│   │   ├── discovery.ts   # Auto-discovery
-│   │   └── transponder-manager.ts
-│   └── utils.ts           # Utility functions
-└── public/                # Static assets
-```
-
-## 🔒 Security
-
-### Access Control
-- Admin-only access (separate from customer site)
-- Local network only - no public internet access
-- Session-based authentication
-- Audit logs for all actions
-
-### Network Security
-- Run on separate port (3001) from customer site (3000)
-- Firewall rules to block external access
-- VPN for remote management
-- HTTPS with self-signed certificate for local network
-
-### Data Protection
-- Encrypted database connections
-- No credit card data stored
-- GDPR-compliant customer data handling
-- Regular automated backups
-
-## 📊 Key Performance Indicators
-
-- **Capacity**: 30 simultaneous drivers
-- **Session Length**: Up to 30 minutes
-- **Update Rate**: 100ms for live timing
-- **Data Retention**: 90 days active, archive thereafter
-- **Backup Frequency**: Every 6 hours
-- **Uptime Target**: 99.9%
-
-## 🚨 Troubleshooting
-
-### LapSnapper Connection Issues
-```bash
-# Check network connectivity
-ping 192.168.1.103
-
-# Verify WebSocket connection
-wscat -c ws://192.168.1.103:9001
-
-# Check firewall
-netsh advfirewall firewall show rule name=all | findstr 9001
-```
-
-### Common Issues & Solutions
-
-| Issue | Possible Cause | Solution |
-|-------|---------------|----------|
-| Can't connect to LapSnapper | IP changed on network restart | System auto-discovers, wait 30s |
-| Transponder not responding | Low battery or damaged | Check battery, physical inspection |
-| Timing delays | Network congestion | Check network traffic, restart router |
-| Session won't start | No transponders selected | Select at least 1 transponder |
-| Data not saving | Database connection lost | Check internet, verify credentials |
-
-### Performance Optimization
-- Clear browser cache regularly
-- Use Chrome/Edge for best performance
-- Close unnecessary browser tabs
-- Monitor server resources
-- Regular database maintenance
+This project is proprietary software for Kartodrom Albania.
 
 ## 📞 Support
 
-### Quick Checks
-1. System Status (bottom of sidebar)
-2. Connection indicator (header)
-3. Dashboard metrics
-4. Error logs in console
+For support, email info@kartodrom.al or visit our [contact page](https://kartodrom.al/kontakt).
 
-### Contact
-- Technical issues: Check system logs
-- LapSnapper support: Refer to v5.20 documentation
-- Database issues: Supabase dashboard
-- Emergency: System administrator
+## 🙏 Acknowledgments
 
-## 🏁 Quick Command Reference
-
-### Development
-```bash
-npm run dev          # Start dev server
-npm run build        # Build for production
-npm run start        # Start production
-npm run lint         # Run linter
-npm run format       # Format code
-```
-
-### System Ports
-- **Customer Website**: http://localhost:3000
-- **Admin Dashboard**: http://localhost:3001
-- **LapSnapper WebSocket**: ws://[IP]:9001
-
-### Session Quick Start
-1. Select transponders → 2. Choose session type → 3. Start → 4. Monitor
-
-### Status Indicators
-- 🟢 **Green pulse**: System online
-- 🟡 **Yellow**: Warning/low battery
-- 🟠 **Orange pulse**: Active/in-use
-- 🔴 **Red**: Error/offline
-- 🟣 **Purple**: Record/fastest
+- Next.js team for the amazing framework
+- Vercel for hosting platform
+- TailwindCSS for utility-first CSS
+- Framer Motion for animations
 
 ---
 
-**Version**: 1.0.0  
-**Built for**: Kartodrom Albania  
-**Technology**: Next.js 14, TypeScript, Tailwind CSS  
-**Integration**: LapSnapper v5.20 Professional Timing System
+Built with ❤️ by [Kartodrom Albania Team](https://kartodrom.al)

@@ -1,112 +1,112 @@
 'use client';
 
-import { useState, useEffect } from 'react';
-import { 
-  Bell, 
-  Search, 
-  User, 
-  LogOut,
-  Settings,
-  ChevronDown,
-  Wifi,
-  WifiOff,
-  RefreshCw
-} from 'lucide-react';
+import { useState } from 'react';
+import Link from 'next/link';
+import { Phone, Menu, X } from 'lucide-react';
 
-export function Header() {
-  const [time, setTime] = useState<Date | null>(null);
-  const [isConnected, setIsConnected] = useState(true);
-  const [showUserMenu, setShowUserMenu] = useState(false);
+interface HeaderProps {
+  lang: string;
+}
 
-  useEffect(() => {
-    // Only set time on client side to avoid hydration mismatch
-    setTime(new Date());
-    const timer = setInterval(() => setTime(new Date()), 1000);
-    return () => clearInterval(timer);
-  }, []);
+export function Header({ lang }: HeaderProps) {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const navigation = [
+    { name: lang === 'sq' ? 'Ballina' : 'Home', href: `/${lang}` },
+    { name: lang === 'sq' ? 'Rreth Nesh' : 'About', href: `/${lang}#about` },
+    { name: lang === 'sq' ? 'Çmimet' : 'Pricing', href: `/${lang}#pricing` },
+    { name: lang === 'sq' ? 'Galeria' : 'Gallery', href: `/${lang}#gallery` },
+    { name: lang === 'sq' ? 'Regjistrimi' : 'Registration', href: `/${lang}/registration` },
+    { name: lang === 'sq' ? 'Kontakt' : 'Contact', href: `/${lang}/kontakt` },
+  ];
 
   return (
-    <header className="h-16 bg-gray-900 border-b border-gray-800 px-6 flex items-center justify-between">
-      {/* Left Section */}
-      <div className="flex items-center gap-4">
-        {/* Search */}
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-500" />
-          <input
-            type="text"
-            placeholder="Search customers, bookings..."
-            className="w-80 pl-10 pr-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-sm focus:outline-none focus:border-red-500 transition-colors"
-          />
-        </div>
+    <header className="fixed top-0 w-full bg-black/90 backdrop-blur-sm border-b border-racing-red/20 z-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center py-4">
+          {/* Logo */}
+          <Link href={`/${lang}`} className="flex items-center space-x-3">
+            <div className="w-10 h-10 bg-racing-red rounded-lg flex items-center justify-center">
+              <span className="text-white font-bold text-xl">K</span>
+            </div>
+            <div className="text-white">
+              <div className="font-bold text-lg">KARTODROM</div>
+              <div className="text-xs text-racing-red">ALBANIA</div>
+            </div>
+          </Link>
 
-        {/* Connection Status */}
-        <div className="flex items-center gap-2 px-3 py-1.5 bg-gray-800 rounded-lg">
-          {isConnected ? (
-            <>
-              <Wifi className="w-4 h-4 text-green-500" />
-              <span className="text-xs text-green-500">LapSnapper Connected</span>
-            </>
-          ) : (
-            <>
-              <WifiOff className="w-4 h-4 text-red-500" />
-              <span className="text-xs text-red-500">Disconnected</span>
-            </>
-          )}
-          <button className="ml-2 p-1 hover:bg-gray-700 rounded">
-            <RefreshCw className="w-3 h-3" />
-          </button>
-        </div>
-      </div>
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center space-x-8">
+            {navigation.map((item) => (
+              <Link
+                key={item.name}
+                href={item.href}
+                className="text-gray-300 hover:text-racing-red transition-colors duration-200 font-medium"
+              >
+                {item.name}
+              </Link>
+            ))}
+          </nav>
 
-      {/* Right Section */}
-      <div className="flex items-center gap-4">
-        {/* Clock */}
-        <div className="text-sm text-gray-400">
-          {time ? time.toLocaleTimeString('en-US', { 
-            hour: '2-digit', 
-            minute: '2-digit', 
-            second: '2-digit' 
-          }) : '--:--:--'}
-        </div>
+          {/* CTA Button */}
+          <div className="hidden md:flex items-center space-x-4">
+            <a
+              href="tel:+355684032373"
+              className="flex items-center space-x-2 text-racing-red hover:text-racing-crimson transition-colors"
+            >
+              <Phone className="w-4 h-4" />
+              <span className="font-medium">+355 68 403 2373</span>
+            </a>
+            <Link
+              href={`/${lang}/booking`}
+              className="bg-racing-red hover:bg-racing-crimson text-white font-bold py-2 px-6 rounded-lg transition-colors duration-200"
+            >
+              {lang === 'sq' ? 'REZERVO' : 'BOOK NOW'}
+            </Link>
+          </div>
 
-        {/* Notifications */}
-        <button className="relative p-2 hover:bg-gray-800 rounded-lg transition-colors">
-          <Bell className="w-5 h-5" />
-          <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
-        </button>
-
-        {/* User Menu */}
-        <div className="relative">
+          {/* Mobile menu button */}
           <button
-            onClick={() => setShowUserMenu(!showUserMenu)}
-            className="flex items-center gap-2 px-3 py-1.5 hover:bg-gray-800 rounded-lg transition-colors"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden text-white p-2"
           >
-            <div className="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center">
-              <User className="w-4 h-4" />
-            </div>
-            <span className="text-sm">Admin</span>
-            <ChevronDown className="w-4 h-4" />
+            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
-
-          {/* Dropdown */}
-          {showUserMenu && (
-            <div className="absolute right-0 mt-2 w-48 bg-gray-800 border border-gray-700 rounded-lg shadow-xl z-50">
-              <button className="w-full px-4 py-2 text-left text-sm hover:bg-gray-700 flex items-center gap-2">
-                <User className="w-4 h-4" />
-                Profile
-              </button>
-              <button className="w-full px-4 py-2 text-left text-sm hover:bg-gray-700 flex items-center gap-2">
-                <Settings className="w-4 h-4" />
-                Settings
-              </button>
-              <hr className="border-gray-700" />
-              <button className="w-full px-4 py-2 text-left text-sm hover:bg-gray-700 text-red-500 flex items-center gap-2">
-                <LogOut className="w-4 h-4" />
-                Logout
-              </button>
-            </div>
-          )}
         </div>
+
+        {/* Mobile Navigation */}
+        {isMenuOpen && (
+          <div className="md:hidden py-4 border-t border-gray-800">
+            <nav className="flex flex-col space-y-4">
+              {navigation.map((item) => (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className="text-gray-300 hover:text-racing-red transition-colors duration-200 font-medium"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  {item.name}
+                </Link>
+              ))}
+              <div className="pt-4 border-t border-gray-800">
+                <a
+                  href="tel:+355684032373"
+                  className="flex items-center space-x-2 text-racing-red mb-4"
+                >
+                  <Phone className="w-4 h-4" />
+                  <span>+355 68 403 2373</span>
+                </a>
+                <Link
+                  href={`/${lang}/booking`}
+                  className="block bg-racing-red hover:bg-racing-crimson text-white font-bold py-3 px-6 rounded-lg text-center transition-colors duration-200"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  {lang === 'sq' ? 'REZERVO TANI' : 'BOOK NOW'}
+                </Link>
+              </div>
+            </nav>
+          </div>
+        )}
       </div>
     </header>
   );
