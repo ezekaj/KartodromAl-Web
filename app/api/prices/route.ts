@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 
+export const dynamic = 'force-static';
+
 // Redirect to the pricing route for backward compatibility
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;

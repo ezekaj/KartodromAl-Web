@@ -1,6 +1,8 @@
-# 🏎️ Kartodrom Albania Website
+# Kartodrom Albania Website
 
-A high-performance, multilingual website for Kartodrom Albania built with Next.js 14, TypeScript, and TailwindCSS. Features a racing-themed neon design, PWA capabilities, and social media integrations.
+A high-performance, multilingual website for Kartodrom Albania built with Next.js 15, TypeScript, and TailwindCSS. Features a racing-themed neon design and social media integrations.
+
+**Live Site:** https://ezekaj.github.io/KartodromAl-Web/
 
 ## ✨ Features
 
@@ -159,32 +161,9 @@ The website is a Progressive Web App with:
 - **InstagramFeed**: Social media gallery
 - **LiveTelemetry**: Racing dashboard
 
-## 🚀 Deployment
+## Deployment
 
-### Vercel (Recommended)
-
-1. Push to GitHub
-2. Import to Vercel
-3. Add environment variables
-4. Deploy
-
-```bash
-vercel --prod
-```
-
-### Docker
-
-```bash
-docker build -t kartodrom-albania .
-docker run -p 3000:3000 kartodrom-albania
-```
-
-### Traditional Hosting
-
-```bash
-npm run build
-npm run start
-```
+Automatically deployed to GitHub Pages via GitHub Actions on push to `main`.
 
 ## 📊 Performance
 
@@ -241,4 +220,4 @@ For support, email info@kartodrom.al or visit our [contact page](https://kartodr
 
 ---
 
-Built with ❤️ by [Kartodrom Albania Team](https://kartodrom.al)
+Built by ELO from [Z.E Digital Tech](https://zedigital.tech)
